@@ -20,6 +20,10 @@
   <a href="README.zh.md">简体中文</a> | <strong>English</strong> | <a href="README.ja.md">日本語</a>
 </p>
 
+<p align="center">
+  <a href="https://socialistic.ai/en/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge"><img src="https://socialistic.ai/api/embed/deepseek-whalechan-caec23?lang=en" alt="Try Whale-chan Character &amp; Comic Studio on Socialistic"></a>
+</p>
+
 <br>
 
 ## Table of Contents
@@ -205,6 +209,9 @@ Character uses Gate 2 and up to 10 generation workers. Comic uses one confirmati
 <br>
 
 ## 🚀 Installation & Environment Setup
+
+> [!TIP]
+> **Try Online Without Local Setup**: Want to test the character-locked illustration and multi-panel comic workflow before cloning or installing ImageMagick and Codex CLI? You can [run Whale-chan Character & Comic Studio online](https://socialistic.ai/en/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink) from a scene description, chat log, or screenshot.
 
 ### Clone Repository & Prepare Environment
 
