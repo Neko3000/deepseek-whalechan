@@ -20,6 +20,10 @@
   <strong>简体中文</strong> | <a href="README.md">English</a> | <a href="README.ja.md">日本語</a>
 </p>
 
+<p align="center">
+  <a href="https://socialistic.ai/zh/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge"><img src="https://socialistic.ai/api/embed/deepseek-whalechan-caec23?lang=zh" alt="在线试用 Whale-chan Character &amp; Comic Studio"></a>
+</p>
+
 <br>
 
 ## 目录
@@ -205,6 +209,9 @@
 <br>
 
 ## 🚀 安装与环境配置
+
+> [!TIP]
+> **免本地环境直接试用**：如果想在克隆仓库、安装 ImageMagick 与 Codex CLI 前先体验锁定角色特征的立绘与多格漫画流程，可以直接[在线试用鲸鱼娘角色设定与多格漫画工作流](https://socialistic.ai/zh/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)，输入场景描述、聊天记录或上传截图即可运行。
 
 ### 克隆仓库与准备运行环境
 
