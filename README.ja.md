@@ -20,6 +20,10 @@
   <a href="README.zh.md">简体中文</a> | <a href="README.md">English</a> | <strong>日本語</strong>
 </p>
 
+<p align="center">
+  <a href="https://socialistic.ai/ja/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=badge"><img src="https://socialistic.ai/api/embed/deepseek-whalechan-caec23?lang=ja" alt="Whale-chan Character &amp; Comic Studio をオンラインで試す"></a>
+</p>
+
 <br>
 
 ## 目次
@@ -204,6 +208,9 @@
 <br>
 
 ## 🚀 インストールと環境構築
+
+> [!TIP]
+> **ローカル環境不要でオンライン試用**：リポジトリのクローンや ImageMagick・Codex CLI の導入前に、キャラクター一貫性を保った立ち絵・複数コマ漫画ワークフローを試したい場合は、[ホエールチャンのイラスト・漫画ワークフローをオンラインで試す](https://socialistic.ai/ja/skill/deepseek-whalechan-caec23?utm_source=github&utm_medium=readme&utm_campaign=20261204-character-design-tools&utm_content=hyperlink)からプロンプト・チャットログ・スクリーンショットを入力してすぐ実行できます。
 
 ### リポジトリのクローンと環境の準備
 
